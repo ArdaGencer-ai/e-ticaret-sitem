@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İletişim - Arda Butik</title>
+  <style>
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ec7115;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: rgb(63, 159, 255);
+  color: white;
+  padding: 20px;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+main {
+  max-width: 800px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button, .hi {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover, .hi:hover {
+  background-color: #218838;
+}
+
+iframe {
+  width: 100%;
+  height: 300px;
+  border: 0;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.header-buttons form {
+  display: inline-block;
+  margin-left: 10px;
+}
+
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+
+<header style="background-color: #000000; color: #FFFFFF;">
+  <div class="header-container" style="display: flex; justify-content: space-between; align-items: center; padding: 10px;">
+
+    <a href="index.php" style="display: flex; align-items: center; text-decoration: none; color: inherit;"> <img src="image/logom.png" width="190" height="70" alt="Logo" style="margin-right: 15px; flex-shrink: 0;"> <div style="font-size: 20px; font-weight: bold; line-height: 1.2;"> Arda<br>Butik 
+      </div>
+
+    </a>
+
+    <div class="header-buttons" style="display: flex; gap: 10px;">
+      <form action="logout.php" method="post" style="margin: 0;">
+        <input class="hi" type="submit" value="Anasayfa 🢧">
+      </form>
+      <form action="edituser.php" method="get" style="margin: 0;">
+        <input class="hi" type="submit" value="Profili Düzenle">
+      </form>
+      <form action="Register.php" method="get" style="margin: 0;">
+        <input class="hi" type="submit" value="Kayıt ol">
+      </form>
+      <form action="login.php" method="get" style="margin: 0;">
+        <input class="hi" type="submit" value="Giriş">
+      </form>
+    </div>
+
+  </div>
+</header>
+
+
+<main>
+  <h2>İletişim Formu</h2>
+  <!-- Not: mailto yerine PHP form işleyici önerilir -->
+  <form name="iletisimFormu" action="mailto:info@ornekfirma.com" method="post" enctype="text/plain">
+    <label for="name">Adınız Soyadınız:</label>
+    <input type="text" id="name" name="adsoyad" required>
+
+    <label for="email">E-posta:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="message">Mesajınız:</label>
+    <textarea id="message" name="mesaj" rows="5" required></textarea>
+
+    <button type="submit">Gönder</button>
+  </form>
+
+  <h2>Adres Bilgileri</h2>
+  <p>Adres: Emek, 3042. Sk., 07600 Manavgat/Antalya</p>
+  <p>Telefon: +90 212 000 00 00</p>
+  <p>E-posta: info@ardabutik.com</p>
+
+  <h2>Konumumuz</h2>
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3195.1211002918085!2d31.467015074821127!3d36.79164676818336!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14c35711342425a1%3A0xca0123f06d98388d!2sManavgat%20KYK%20Erkek%20%C3%B6%C4%9Frenci%20yurdu!5e0!3m2!1str!2str!4v1746131251734!5m2!1str!2str" 
+    allowfullscreen 
+    loading="lazy"
+    style="border:0; width:100%; height:500px; border-radius:10px;" 
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</main>
+
+<footer>
+  <p>&copy; 2025 Arda Butik - Tüm hakları saklıdır.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hakkımızda -Arda Butik</title>
+  <style>
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ec7115;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: rgb(63, 159, 255);
+  color: white;
+  padding: 20px;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+main {
+  max-width: 800px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+button, .hi {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover, .hi:hover {
+  background-color: #218838;
+}
+
+.header-buttons form {
+  display: inline-block;
+  margin-left: 10px;
+}
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+
+<header style="background-color: #000000; color: #FFFFFF;">
+  <div class="header-container" style="display: flex; justify-content: space-between; align-items: center; padding: 10px;">
+
+    <a href="index.php" style="display: flex; align-items: center; text-decoration: none; color: inherit;"> <img src="image/logom.png" width="190" height="70" alt="Logo" style="margin-right: 15px; flex-shrink: 0;"> <div style="font-size: 20px; font-weight: bold; line-height: 1.2;"> Arda<br>Butik 
+      </div>
+
+    </a>
+
+    <div class="header-buttons" style="display: flex; gap: 10px;">
+      <form action="logout.php" method="post" style="margin: 0;">
+        <input class="hi" type="submit" value="Anasayfa 🢧">
+      </form>
+      <form action="edituser.php" method="get" style="margin: 0;">
+        <input class="hi" type="submit" value="Profili Düzenle">
+      </form>
+      <form action="Register.php" method="get" style="margin: 0;">
+        <input class="hi" type="submit" value="Kayıt ol">
+      </form>
+      <form action="login.php" method="get" style="margin: 0;">
+        <input class="hi" type="submit" value="Giriş">
+      </form>
+    </div>
+
+  </div>
+</header>
+
+<!-- MAIN -->
+
+<main>
+  <h2>Hakkımızda</h2>
+  <p>
+    Arda Butik, 2020 yılında kurulmuş olup, kaliteli ve özgün giyim ürünlerini siz değerli müşterilerimize sunmayı amaç edinmiştir.
+    Müşteri memnuniyetini ön planda tutarak, yenilikçi ve modaya uygun tasarımlarla her zevke hitap eden ürünler sunmaktayız.
+  </p>
+
+  <p>
+    Misyonumuz, hem yerel hem de dijital pazarda güvenilir ve tercih edilen bir marka olmak; vizyonumuz ise kaliteli ürün ve hizmet anlayışımızla modaya yön veren bir marka haline gelmektir.
+  </p>
+
+  <p>
+    Mağazamız Antalya’nın Manavgat ilçesinde yer almakta olup, online platformlarımız aracılığıyla da Türkiye'nin her yerine hizmet vermekteyiz.
+    Her geçen gün büyüyen ailemize katıldığınız için teşekkür ederiz.
+  </p>
+
+  <h3>Değerlerimiz</h3>
+  <ul>
+    <li>Müşteri memnuniyeti</li>
+    <li>Güvenilir alışveriş</li>
+    <li>Kaliteli ürün anlayışı</li>
+    <li>Yenilikçilik ve şeffaflık</li>
+  </ul>
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <p>&copy; 2025 Arda Butik - Tüm hakları saklıdır.</p>
+</footer>
+
+</body>
+</html>
